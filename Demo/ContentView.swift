@@ -9,13 +9,21 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            Tab("Controls", systemImage: "gamecontroller.circle") {
+                ControlsView()
+            }
+            Tab("Custom", systemImage: "oar.2.crossed.circle") {
+                CustomView()
+            }
+            Tab("Containers", systemImage: "shippingbox") {
+                ContainersView()
+            }
+            Tab(role: .search) {
+                SearchView()
+            }
         }
-        .padding()
+        .tabBarMinimizeBehavior(.onScrollDown)
     }
 }
 
