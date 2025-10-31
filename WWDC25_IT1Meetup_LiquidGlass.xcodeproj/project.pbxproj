@@ -11,9 +11,9 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		C605B88D2E7F184B0053ECE1 /* Demo */ = {
+		C605B88D2E7F184B0053ECE1 /* WWDC25_IT1Meetup_LiquidGlass */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Demo;
+			path = WWDC25_IT1Meetup_LiquidGlass;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		C605B8822E7F184B0053ECE1 = {
 			isa = PBXGroup;
 			children = (
-				C605B88D2E7F184B0053ECE1 /* Demo */,
+				C605B88D2E7F184B0053ECE1 /* WWDC25_IT1Meetup_LiquidGlass */,
 				C605B88C2E7F184B0053ECE1 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,7 +61,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				C605B88D2E7F184B0053ECE1 /* Demo */,
+				C605B88D2E7F184B0053ECE1 /* WWDC25_IT1Meetup_LiquidGlass */,
 			);
 			name = Demo;
 			packageProductDependencies = (
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = C605B8862E7F184B0053ECE1 /* Build configuration list for PBXProject "Demo" */;
+			buildConfigurationList = C605B8862E7F184B0053ECE1 /* Build configuration list for PBXProject "WWDC25_IT1Meetup_LiquidGlass" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -313,7 +313,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		C605B8862E7F184B0053ECE1 /* Build configuration list for PBXProject "Demo" */ = {
+		C605B8862E7F184B0053ECE1 /* Build configuration list for PBXProject "WWDC25_IT1Meetup_LiquidGlass" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C605B8942E7F184D0053ECE1 /* Debug */,
